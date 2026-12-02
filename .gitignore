@@ -9,6 +9,8 @@ coverage/
 *.tsbuildinfo
 
 # Secrets / local config
+.env
+.env.*
 !.env.example
 *.pem
 *.p8
@@ -45,4 +47,3 @@ Thumbs.db
 
 # Per-machine Xcode env (local Node path)
 mobile/ios/.xcode.env.local
-config.bat
