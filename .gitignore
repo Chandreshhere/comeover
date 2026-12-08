@@ -9,6 +9,8 @@ coverage/
 *.tsbuildinfo
 
 # Secrets / local config
+.env
+.env.*
 !.env.example
 *.pem
 *.p8
@@ -50,4 +52,3 @@ mobile/ios/.xcode.env.local
 mobile/ios/build-run/
 mobile/ios/build-run.log
 mobile/ios/xcbuild-release.log
-config.bat
